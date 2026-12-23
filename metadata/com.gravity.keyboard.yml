@@ -1,0 +1,26 @@
+Categories:
+  - Keyboard & IME
+License: Apache-2.0
+AuthorName: mdnightdev
+SourceCode: https://github.com/mdnightdev/pc-keyboard
+IssueTracker: https://github.com/mdnightdev/pc-keyboard/issues
+Changelog: https://github.com/mdnightdev/pc-keyboard/releases
+
+AutoName: Gravity Keyboard
+
+RepoType: git
+Repo: https://github.com/mdnightdev/pc-keyboard
+
+Builds:
+  - versionName: '1.63'
+    versionCode: 63
+    commit: a6ab65c2cd1662da377a33459347a9c351da206d
+    gradle:
+      - yes
+    gradleProps:
+      - fdroid=true
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: Tags
+CurrentVersion: '1.63'
+CurrentVersionCode: 63
