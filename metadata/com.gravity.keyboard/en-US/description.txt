@@ -1,0 +1,9 @@
+Gravity Keyboard is an offline Android keyboard for daily typing and terminal work. It has no ads, no tracking and no INTERNET permission.
+
+PC layout: Esc, Tab, Ctrl, Alt, Shift, arrow keys and F1-F12. Ctrl shortcuts work in normal apps and pass through raw in terminal apps like Termux.
+
+English: 49k word frequency dictionary, 76k spellcheck words (US and GB variants), learned user words, glide typing and autocorrect.
+
+中文: pinyin (qwerty, T9 and shuangpin), zhuyin, fuzzy pinyin and simplified/traditional toggle.
+
+Also includes a clipboard manager with pinned history, an emoji panel and five themes.
